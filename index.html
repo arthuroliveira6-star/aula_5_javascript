@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form id="form-inspecao">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome">
+
+        <Label for="email">E-mail</Label>
+        <input type="email" id="email" name="email">
+
+        <label for="setor">Setor</label>
+        <select id="setor">
+            <option value="">Selecione</option>
+            <option value="opercao">operacao</option>
+            <option value="manutencao">manutencao</option>
+            <option value="seguranca">seguranca</option>
+        </select>
+
+        <p>Prioridade</p>
+        <label><input type="radio" name="prioridade" value="baixa">Baixa</label>
+         <label><input type="radio" name="prioridade" value="media">media</label>
+          <label><input type="radio" name="prioridade" value="alta">alta</label>
+          
+          <label for="descricao">descricao</label>
+          <textarea id="descricao" id=""></textarea>
+
+          <label>
+            <input type="checkbox" id="termos" >Confirma as informações a serem enviadas?
+          </label>
+
+          <button type="submit">Enviar</button>
+          
+          <p id="mensagem"></p>
+    </form>
+
+    <script>
+        const form = document.getElementById('form-inspecao');
+        const mensagem = document.getElementById('mensagem');
+
+        form.addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            
+        });
+    </script>
+</body>
+</html>
